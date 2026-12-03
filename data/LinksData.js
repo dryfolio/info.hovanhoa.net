@@ -91,15 +91,6 @@ const webLinks = [
         on: true
     },
     {
-        title: 'Book',
-        desc: "reading list",
-        tone: '#2f6a4c',
-        url: 'https://book.hovanhoa.net',
-        type: 'checkout',
-        icon: '/doc.png',
-        on: true
-    },
-    {
         title: 'Movie',
         desc: "watch log",
         tone: '#a24a3c',
